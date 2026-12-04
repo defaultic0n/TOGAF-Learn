@@ -1,0 +1,31 @@
+TOGAF 10 STUDY SPRINT
+=====================
+
+START STUDYING NOW
+1. Extract the entire ZIP into one folder.
+2. Open index.html in Chrome, Edge, Firefox or Safari. The lessons and
+   quizzes are bundled; no account or internet connection is needed.
+3. Start with Session 01. Pick 35 min (10 learn, 15 practice, 10 recall)
+   or 10 min (4 learn, 3 practice, 3 recall). Use the timer if helpful.
+
+INSTALL AS A PROGRESSIVE WEB APP (OPTIONAL)
+For a desktop local install, if Python 3 is available, open a terminal in
+this extracted folder and run:
+    python -m http.server 8000 --bind 127.0.0.1
+(Use python3 in place of python where needed.) Keep that terminal open for
+initial setup. In Chrome or Edge, visit http://localhost:8000/ and wait for
+Setup to report “Ready”. Use the browser's Install app menu if supported.
+The installed app can be reopened offline after the initial cache setup.
+
+For mobile install, place these files on an approved HTTPS static host.
+Open that address in the phone browser. On iPhone/iPad use Safari's Share
+menu > Add to Home Screen. On Android Chrome use Install app / Add to Home
+Screen as shown by your browser. The package is not hosted for you.
+
+PROGRESS & SCORES
+Progress is kept on this device in the same browser and at the same
+address; it does not sync. Opening the file directly and running it from
+localhost use separate storage. File mode storage can vary by browser.
+The question bank is original and unofficial. The practice points are not
+an official exam score. Use these sessions to learn and diagnose gaps;
+check the official certification syllabus and exam instructions separately.
